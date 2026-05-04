@@ -22,5 +22,10 @@ El archivo .env y credentials.json van en la raíz del proyecto
 Iniciar:
 
 ```bash
-bun run index.ts
+bun start
+```
+Iniciar como desarrollador:
+
+```bash
+bun dev
 ```
