@@ -8,10 +8,10 @@ bun install
 
 Crear archivo .env y meter el token del bot:
 
-´´´
+```
 BOT_TOKEN=Token de tu bot
 ID_HOJA= id de la url de la hoja de cálculo
-´´´
+```
 
 Conseguir archivo json de la api de google en google cloud y llamarlo credentials.json
 
